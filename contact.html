@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechHub Electronics | Contact Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fa-solid fa-microchip me-2 text-info"></i>Tech<span>Hub</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-info btn-sm text-dark fw-semibold px-3" href="products.html">
+              <i class="fa-solid fa-cart-shopping me-1"></i> Cart <span class="badge bg-dark text-white cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header text-center">
+    <div class="container">
+      <h1 class="fw-bold">Contact Us</h1>
+      <p class="lead mb-0 text-light">Questions about a product, warranty, or order? Send us a message.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="pb-5">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <h3 class="fw-bold mb-3">Get In Touch</h3>
+          <p class="text-muted mb-4">Visit our Islamabad store or reach out online for quick support on specs, stock, and delivery.</p>
+
+          <div class="d-flex align-items-start mb-3">
+            <div class="icon-box me-3 mb-0"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h6 class="fw-bold mb-1">Store Address</h6>
+              <p class="text-muted small mb-0">Plaza 14, Sector I-8 Markaz, Islamabad, Pakistan</p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-start mb-3">
+            <div class="icon-box me-3 mb-0"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h6 class="fw-bold mb-1">Phone / WhatsApp</h6>
+              <p class="text-muted small mb-0">+92 300 1234567</p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-start mb-3">
+            <div class="icon-box me-3 mb-0"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h6 class="fw-bold mb-1">Email</h6>
+              <p class="text-muted small mb-0">support@techhub.pk</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card border-0 shadow-sm p-4 rounded-4">
+            <h4 class="fw-bold mb-3">Send a Message</h4>
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input type="text" id="name" class="form-control" placeholder="Enter your name" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" id="email" class="form-control" placeholder="you@example.com" required />
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" id="subject" class="form-control" placeholder="Product inquiry / Order help" required />
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea id="message" rows="5" class="form-control" placeholder="Write your message here..." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary px-4 py-2 fw-semibold">
+                    <i class="fa-solid fa-paper-plane me-2"></i>Send Message
+                  </button>
+                </div>
+              </div>
+              <div id="formAlert" class="d-none"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="text-white fw-bold"><i class="fa-solid fa-microchip me-2 text-info"></i>TechHub</h5>
+          <p class="small">Your trusted online destination in Islamabad for genuine laptops, smartphones, audio gear, and everyday tech accessories.</p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-white fw-bold">Quick Links</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-1"><a href="index.html">Home</a></li>
+            <li class="mb-1"><a href="about.html">About Us</a></li>
+            <li class="mb-1"><a href="products.html">Products
